@@ -1,0 +1,41 @@
+SEMESTER RESULT REPORT
+========================================================================
+AB rule: Counted as 0
+
+Roll: 101 | Name: Aman
+Marks: {'python': 78, 'maths': 85, 'physics': 69, 'english': 90}
+Total: 322/400
+Percentage: 80.50%
+Grade: B | Result: PASS
+------------------------------------------------------------------------
+Roll: 102 | Name: Bhavya
+Marks: {'python': 92, 'maths': 88, 'physics': 95, 'english': 81}
+Total: 356/400
+Percentage: 89.00%
+Grade: A | Result: PASS
+------------------------------------------------------------------------
+Roll: 103 | Name: Chirag
+Marks: {'python': 45, 'maths': 0, 'physics': 52, 'english': 60}
+Total: 157/400
+Percentage: 39.25%
+Grade: F | Result: FAIL
+------------------------------------------------------------------------
+Roll: 105 | Name: Esha
+Marks: {'python': 88, 'maths': 91, 'physics': 79, 'english': 84}
+Total: 342/400
+Percentage: 85.50%
+Grade: A | Result: PASS
+------------------------------------------------------------------------
+Roll: 106 | Name: Farhan
+Marks: {'python': 34, 'maths': 41, 'physics': 38, 'english': 50}
+Total: 163/400
+Percentage: 40.75%
+Grade: D | Result: FAIL
+------------------------------------------------------------------------
+
+CLASS SUMMARY
+Topper: Bhavya (Roll No. 102)
+Topper Percentage: 89.00%
+Class Average: 67.00%
+Valid Records: 5
+Invalid Records: 2
